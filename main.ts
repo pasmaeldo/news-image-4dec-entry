@@ -4,8 +4,9 @@
 // radiation leaked), with four more stories across regions and fields
 // (Kremlin's fake Burnham-Macron transcript, the Houthi strike that killed
 // Syria's navy chief, renewed strikes on Kyiv, the California-Tijuana
-// storm) and a four-item ticker (Gaza force, EU Ukraine funding, France
-// poverty record, Gonzalez's return to Venezuela). Every story was checked
+// storm) and a five-item ticker (Gaza force, EU Ukraine funding, France
+// poverty record, Gonzalez's return to Venezuela, Nepal declaring its
+// August-flood missing dead). Every story was checked
 // against 4 December reporting before the image was drawn; the five scene
 // photographs are original illustrations, and all text is crisp vector
 // type. The image is composed once, at build time (1024x1024 PNG under the
